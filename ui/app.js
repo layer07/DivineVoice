@@ -1213,6 +1213,7 @@ function viewAbout() {
     </section>
     <section class="card">
       <dl class="kv">
+        <dt>author</dt><dd>Magnus Leatti (${link('https://github.com/layer07', 'layer07')})</dd>
         <dt>config</dt><dd class="mono">${esc(s.paths.config)}</dd>
         <dt>data</dt><dd class="mono">${esc(s.paths.home)}</dd>
         <dt>models</dt><dd class="mono">${esc(s.paths.models)}</dd>
